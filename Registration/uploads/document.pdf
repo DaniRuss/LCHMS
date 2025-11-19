@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Justice Bureau Notifications</title>
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <style>
+    .collapse.navbar-collapse {
+      padding-left: 1000px !important;
+    }
+    .dropdown-menu {
+      left: auto !important;
+      right: 0 !important;
+    }
+    .dropdown-menu.dropdown-menu-right {
+      left: auto !important;
+      right: 0 !important;
+      overflow-y: visible;
+    }
+    .row.justify-content-center {
+      padding-top: 10px !important;
+      padding-right: 100px !important;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Justice Bureau</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="notificationDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-bell"></i>
+              <span class="notification-badge">0</span>
+            </a>
+            <div class="dropdown-menu" aria-labelledby="notificationDropdown">
+              <!-- PHP code to fetch and display notification items -->
+                          </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-user"></i>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
+              <!-- User Info -->
+              <div class="dropdown-item user-header">
+                <p>
+                  Name : Asnake Abate Abebe <br/>Position : traige expert <br/><small>Registration Date : 2024-04-17</small>                </p>
+              </div>
+              <div class="dropdown-divider"></div>
+              <!-- User Actions -->
+              <div class="dropdown-item">
+                <button class="btn btn-info btn-block">
+                  <span class="fa fa-edit"></span>
+                  <a href="changeusername.php?AssetUList=NQ=="> Change Username </a>                </button><br/>
+                <button class="btn btn-info btn-block" data-toggle="modal" type="button" data-target="#pass">
+                  <span class="fa fa-edit"></span> Change Password
+                </button><br/>
+                <a href="logout.php" class="btn btn-warning btn-block">
+                  <span class="fa fa-lock"></span> Logout
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap and jQuery scripts -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
+Statment.pdf

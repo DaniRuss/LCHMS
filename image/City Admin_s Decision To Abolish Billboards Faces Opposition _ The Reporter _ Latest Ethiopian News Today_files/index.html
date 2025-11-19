@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<!-- saved from url=(0153)https://tpc.googlesyndication.com/sadbundle/$csp%3Der3$/4841209432341022676/index.html#t=11868615413351641012&p=https%3A%2F%2Fgoogleads.g.doubleclick.net -->
+<html lang="en-us"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script src="./f(1).txt" type="text/javascript"></script><script src="./f(2).txt" type="text/javascript"></script><meta content="width=device-width" name="viewport"><meta content="true" name="handheldfriendly"><meta content="width=728,height=90" name="ad.size"><title>188_html5_htmlconv1_728_90</title><style>
+    html, body {
+      width: 728px;
+      height: 90px;
+      overflow: hidden;
+      content: url(princess_attack.png) url(galahad_weak_walk.png) url(galahad_strong_walk.png) url(galahad_strong_run.png);
+    }
+
+    body {
+      margin: 0;
+      position: relative;
+    }
+
+      body * {
+        position: absolute;
+      }
+
+    main {
+      background: url(background.jpg);
+      width: 100%;
+      height: 100%;
+      --princess-width: 62px;
+      --princess-height: 82px;
+      --princess-left: 489px;
+      --princess-top: 2px;
+    }
+
+    .number {
+      transform: translate(-50%, -100%);
+      left: 50%;
+      top: 0;
+      display: flex;
+      flex-direction: row;
+    }
+
+      .number > * {
+        position: relative;
+      }
+
+    .digit {
+      background-size: calc(100% * 10 * 2) 100%;
+      width: 7.5px;
+      height: 15px;
+    }
+
+      .digit.red {
+        background-image: url(digits_red.png);
+      }
+
+      .digit.blue {
+        background-image: url(digits_blue.png);
+      }
+
+    #princess {
+      width: var(--princess-width);
+      height: var(--princess-height);
+      left: var(--princess-left);
+      top: var(--princess-top);
+      z-index: 2;
+    }
+
+      #princess > .number {
+        left: 100%;
+        top: 12.5%;
+      }
+
+    @keyframes princess_idle {
+      to {
+        background-position-x: calc(100% * -36);
+      }
+    }
+
+    #princess.idle {
+      background: url(princess_idle.png);
+      background-size: calc(100% * 36) 100%;
+      animation: princess_idle 2.4s steps(36) infinite;
+    }
+
+    @keyframes princess_attack {
+      to {
+        background-position-x: calc(100% * -68);
+      }
+    }
+
+    #princess.attack {
+      background: url(princess_attack.png);
+      background-size: calc(100% * 68) 100%;
+      animation: princess_attack 1.86s steps(68);
+    }
+
+    .galahad {
+      width: 15px;
+      height: 15px;
+      transform: translate(-50%, -100%);
+      top: calc(50% + 3px);
+    }
+
+    @keyframes galahad_idle {
+      to {
+        background-position-x: calc(100% * -21);
+      }
+    }
+
+    .galahad.idle {
+      background-size: calc(100% * 21) 100%;
+      animation: galahad_idle 1.4s steps(21) infinite;
+    }
+
+    .galahad.weak.idle {
+      background-image: url(galahad_weak_idle.png);
+    }
+
+    .galahad.strong.idle {
+      background-image: url(galahad_strong_idle.png);
+    }
+
+    @keyframes galahad_walk {
+      to {
+        background-position: calc(100% * -18);
+      }
+    }
+
+    .galahad.walk {
+      background-size: calc(100% * 18) 100%;
+      animation: galahad_walk .6s steps(18) infinite;
+    }
+
+    .galahad.weak.walk {
+      background-image: url(galahad_weak_walk.png);
+    }
+
+    .galahad.strong.walk {
+      background-image: url(galahad_strong_walk.png);
+    }
+
+    @keyframes galahad_strong_run {
+      to {
+        background-position: calc(100% * -11);
+      }
+    }
+
+    .galahad.strong.run {
+      background: url(galahad_strong_run.png);
+      background-size: calc(100% * 11) 100%;
+      animation: galahad_strong_run .73s steps(11) infinite;
+    }
+
+    @keyframes fall {
+      from {
+        left: calc(var(--princess-left) + var(--princess-width) * .7295);
+        top: calc(var(--princess-top) + var(--princess-height) * .7187);
+      }
+
+      to {
+        left: calc(var(--princess-left) + var(--princess-width) * .7295);
+        top: calc(var(--princess-top) + var(--princess-height) * 1.0562);
+      }
+    }
+
+    .galahad.strong.fall {
+      animation: galahad_idle 1.4s steps(21) infinite, fall .33s linear forwards paused;
+    }
+
+    #bones {
+      background: url(bones.png);
+      width: 24px;
+      height: 10px;
+      transform: translate(-50%, -100%);
+      left: calc(var(--princess-left) + var(--princess-width) * .6803);
+      top: calc(var(--princess-top) + var(--princess-height) * 1.0562);
+      z-index: 2;
+    }
+
+    .skeleton {
+      background: url(skeleton.png);
+      width: 20px;
+      height: 10px;
+      transform: translate(-50%, -100%);
+      z-index: 1;
+    }
+
+      .skeleton.idle {
+        left: calc(var(--princess-left) + var(--princess-width) * .7295);
+        top: calc(var(--princess-top) + var(--princess-height) * 1.0562);
+      }
+
+      .skeleton.fall {
+        animation: fall .33s linear forwards paused;
+      }
+
+    #cys {
+      background: url(cys.png);
+      width: 418px;
+      height: 42px;
+      transform: translate(-50%, -50%);
+      left: 31.25%;
+      top: 25%;
+    }
+
+    @keyframes try {
+      from {
+        transform: scale(1.1, 1.1);
+      }
+      to {
+        transform: scale(1, 1);
+      }
+    }
+
+    #try {
+      background: url(try.png);
+      animation: try .25s linear alternate infinite;
+      width: 48px;
+      height: 90px;
+      transform-origin: center bottom;
+      right: -1px;
+      top: 0;
+    }
+
+    #logo {
+      background: url(logo.png);
+      width: 51px;
+      height: 35px;
+      transform: translate(-50%, -50%);
+      left: 31.25%;
+      top: 75%;
+    }
+  </style><script type="text/javascript" src="./Iz_JHV4l5fZH2lEwuRpjHaPHNWUwFDhgi74JYFsnLYc.js"></script></head><body onclick="ExitApi.exit();" style="cursor:pointer">
+
+
+  
+  
+  
+  
+  
+
+  <main>
+    <div class="attack" id="princess"><div class="number"><div class="digit red" style="background-position-x: -33.75px;"></div><div class="digit red" style="background-position-x: -78.75px;"></div></div></div>
+    <div class="skeleton fall"></div>
+    <div class="skeleton idle"></div>
+    <div id="bones"></div>
+  <div class="galahad strong idle" style="left: 331.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad weak idle" style="left: 316.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -3.75px;"></div></div></div><div class="galahad strong idle" style="left: 301.5px;"><div class="number"><div class="digit blue" style="background-position-x: -63.75px;"></div><div class="digit blue" style="background-position-x: -138.75px;"></div></div></div><div class="galahad weak idle" style="left: 286.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -3.75px;"></div></div></div><div class="galahad strong idle" style="left: 271.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -93.75px;"></div></div></div><div class="galahad weak walk" style="left: 256.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div></div></div><div class="galahad weak walk" style="left: 241.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: 226.5px;"><div class="number"><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad strong walk" style="left: 211.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -18.75px;"></div></div></div><div class="galahad weak walk" style="left: 196.5px;"><div class="number"><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad strong walk" style="left: 181.5px;"><div class="number"><div class="digit blue" style="background-position-x: -63.75px;"></div><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad weak walk" style="left: 166.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div></div></div><div class="galahad weak walk" style="left: 151.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad strong walk" style="left: 136.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -3.75px;"></div></div></div><div class="galahad weak walk" style="left: 121.5px;"><div class="number"><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad strong walk" style="left: 106.5px;"><div class="number"><div class="digit blue" style="background-position-x: -63.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: 91.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -3.75px;"></div></div></div><div class="galahad strong walk" style="left: 76.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: 61.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -18.75px;"></div></div></div><div class="galahad weak walk" style="left: 46.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -123.75px;"></div></div></div><div class="galahad strong walk" style="left: 31.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -123.75px;"></div></div></div><div class="galahad weak walk" style="left: 16.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -123.75px;"></div></div></div><div class="galahad weak walk" style="left: 1.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -48.75px;"></div></div></div><div class="galahad strong walk" style="left: -13.5px;"><div class="number"><div class="digit blue" style="background-position-x: -63.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div></div></div><div class="galahad strong walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -108.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -33.75px;"></div><div class="digit blue" style="background-position-x: -33.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -48.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -33.75px;"></div></div></div><div class="galahad strong walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -48.75px;"></div><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -63.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -18.75px;"></div><div class="digit blue" style="background-position-x: -78.75px;"></div></div></div><div class="galahad weak walk" style="left: -28.5px;"><div class="number"><div class="digit blue" style="background-position-x: -78.75px;"></div></div></div></main>
+  <div id="cys"></div>
+  <div id="try"></div>
+  <div id="logo"></div>
+  <script src="./main.js"></script>
+
+</body></html>
